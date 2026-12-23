@@ -1,0 +1,14 @@
+# Cheyenne County, NE Housing Market & Home Prices (2026)
+
+> The typical home in Cheyenne County, NE is worth $139,700. Prices are up 49% over five years. The typical rent is $821 a month.
+
+## What the data shows
+
+1. Have home prices gone up in Cheyenne County, NE? Prices are up 32% over ten years, through 2025. In 2025 alone they went down 2%.
+2. Is it expensive to buy in Cheyenne County, NE? A typical home costs 2.3 years of the typical household income. Across the U.S. it is 4.1.
+3. The typical home in Cheyenne County, NE is worth $139,700. Prices are up 49% over five years. The typical rent is $821 a month.
+4. What is the typical home price in Cheyenne County, NE? The typical home in Cheyenne County, NE is worth $139,700. Prices are up 49% over five years. The typical rent is $821 a month.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/ne/cheyenne-county/housing-market](https://www.aptologia.com/us/home/ne/cheyenne-county/housing-market)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
